@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>Russe avec Loui</title>
+<style>
+body{margin:0;background:#111827;color:#f8fafc;font-family:-apple-system,sans-serif;padding:24px}
+header{color:#a5f3d0;font-size:14px}
+h1{font-size:30px}
+.card{background:#1f2937;padding:22px;border-radius:20px;margin:18px 0}
+button{background:#a5f3d0;border:0;border-radius:12px;padding:14px;margin:5px;font-size:16px;font-weight:bold}
+.word{font-size:32px;color:#c4b5fd}
+p{line-height:1.6}
+</style>
+</head>
+<body>
+<header>TON COMPAGNON DE LANGUE</header>
+<h1>🇷🇺 Russe avec Loui</h1>
+<p>Un peu de russe chaque jour. À ton rythme.</p>
+<div class="card">
+<h2>Mot du jour</h2>
+<div class="word" id="word">Привет</div>
+<p id="translation">Salut</p>
+<button onclick="next()">Mot suivant</button>
+</div>
+<div class="card">
+<h2>Premières expressions</h2>
+<p>Привет — Salut</p>
+<p>Спасибо — Merci</p>
+<p>Да — Oui</p>
+<p>Нет — Non</p>
+<p>Пожалуйста — S'il te plaît / De rien</p>
+<p>До свидания — Au revoir</p>
+</div>
+<div class="card">
+<h2>Mini quiz</h2>
+<p>Que signifie Спасибо ?</p>
+<button onclick="alert('Exact ! Bravo 🎉')">Merci</button>
+<button onclick="alert('Pas tout à fait !')">Au revoir</button>
+</div>
+<script>
+let i=0;
+let words=[["Привет","Salut"],["Спасибо","Merci"],["Пожалуйста","S'il te plaît / De rien"],["До свидания","Au revoir"],["Хорошо","Bien"],["Да","Oui"],["Нет","Non"]];
+function next(){i=(i+1)%words.length;document.getElementById("word").textContent=words[i][0];document.getElementById("translation").textContent=words[i][1]}
+</script>
+</body>
+</html>
